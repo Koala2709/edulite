@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Pengantar Flutter",
+    "content": "Flutter adalah framework UI dari Google untuk membangun aplikasi mobile, web, dan desktop dari satu codebase. Flutter menggunakan bahasa Dart dan menyediakan widget yang dapat dikustomisasi untuk membangun antarmuka pengguna yang indah dan responsif.\n\nKeunggulan Flutter:\n- Hot Reload untuk development yang lebih cepat\n- Widget yang dapat dikustomisasi\n- Performance yang tinggi\n- Support untuk multiple platform\n- Material Design dan Cupertino Design\n\nFlutter sangat cocok untuk developer yang ingin membuat aplikasi berkualitas tinggi dengan waktu development yang singkat.",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 2,
+    "title": "Dasar Dart",
+    "content": "Dart adalah bahasa pemrograman yang dikembangkan oleh Google dan digunakan oleh Flutter. Dart dirancang untuk pemrograman berorientasi objek dengan performa tinggi.\n\nKonsep Dasar Dart:\n1. Variables dan Types - var, int, String, double, bool, List, Map\n2. Functions - cara mendefinisikan dan memanggil fungsi\n3. Control Flow - if/else, for, while, switch\n4. Classes and Objects - konsep OOP di Dart\n5. Collections - List, Set, Map untuk menyimpan data\n6. Null Safety - fitur untuk mencegah null pointer exception\n\nPemahaman Dart yang baik adalah fondasi untuk menjadi Flutter developer yang handal.",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 3,
+    "title": "State Management",
+    "content": "State management adalah proses mengatur perubahan data (state) pada aplikasi Flutter. Ketika state berubah, UI akan di-update secara otomatis.\n\nPopuler State Management Solutions:\n1. setState - Paling sederhana, cocok untuk aplikasi kecil\n2. Provider - Mudah dipelajari dan scalable\n3. Riverpod - Evolution dari Provider dengan lebih powerful\n4. GetX - Solusi all-in-one dengan banyak fitur\n5. MobX - Reactive programming approach\n6. Redux - Centralized state management\n\nUntuk project EduLite, kami menggunakan Provider karena:\n- Mudah dipahami\n- Performa baik\n- Community support yang besar\n- Scalable untuk project yang lebih besar",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 4,
+    "title": "Widget dan Layout",
+    "content": "Widget adalah building block fundamental dalam Flutter. Setiap element di Flutter adalah widget yang immutable dan digunakan untuk mendeskripsikan bagian dari user interface.\n\nTipe-tipe Widget:\n1. Stateless Widgets - Widget yang tidak punya state, output nya selalu sama\n2. Stateful Widgets - Widget yang punya state, bisa berubah saat runtime\n3. Layout Widgets - Widget untuk mengatur posisi dan ukuran child widget\n   - Row, Column, Stack, GridView, ListView\n4. Material Widgets - Widget mengikuti Material Design\n5. Cupertino Widgets - Widget mengikuti iOS Design\n\nMemahami widget hierarchy dan composition adalah kunci untuk membuat UI yang kompleks dan maintainable.",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 5,
+    "title": "Networking dan API",
+    "content": "Networking adalah cara aplikasi Flutter berkomunikasi dengan server untuk mendapatkan atau mengirim data.\n\nConsep Penting:\n1. HTTP Request Methods - GET, POST, PUT, DELETE\n2. JSON Parsing - Mengubah JSON string menjadi object Dart\n3. Async/Await - Cara menangani operasi asynchronous\n4. Error Handling - Menangani error saat komunikasi dengan server\n\nPopular HTTP Libraries:\n- http package - Paling sederhana dan lightweight\n- dio - Lebih powerful dengan interceptors\n- retrofit - Untuk REST API yang lebih kompleks\n\nBest Practices:\n- Selalu handle loading state\n- Implementasikan error handling yang proper\n- Cache data untuk mengurangi request\n- Gunakan timeout untuk prevent hanging requests",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 6,
+    "title": "Navigation dan Routing",
+    "content": "Navigation adalah cara user berpindah dari satu screen ke screen lain dalam aplikasi.\n\nTipe Navigation di Flutter:\n1. Named Routes - Menggunakan nama route yang predefined\n2. Push/Pop - Menambah atau menghapus route dari navigation stack\n3. Navigator 2.0 - Sistem routing yang lebih modern dan deklaratif\n4. Go Router - Package pihak ketiga yang lebih sederhana\n\nHierarki Navigation di EduLite:\n- SplashScreen (initial route)\n- LoginScreen\n- DashboardScreen (hub)\n  - MaterialsListScreen\n    - MaterialDetailScreen\n  - QuizStartScreen\n    - QuizQuestionScreen\n    - QuizResultScreen\n  - FocusModeScreen\n  - ProfileScreen\n\nMendesain navigation flow yang baik adalah penting untuk user experience yang baik.",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 7,
+    "title": "Local Storage dan Persistence",
+    "content": "Local storage adalah cara menyimpan data di device pengguna tanpa perlu mengirim ke server.\n\nOpsi Local Storage di Flutter:\n1. SharedPreferences - Menyimpan key-value pairs sederhana\n   - Cocok untuk: username, settings, boolean flags\n   - Limitation: Tidak bisa menyimpan object kompleks\n\n2. File I/O - Menyimpan data sebagai file text atau binary\n   - Cocok untuk: Data besar seperti cache\n   - Limitation: Tidak terenkripsi\n\n3. SQLite/Hive - Database lokal\n   - Cocok untuk: Data yang kompleks dan besar\n   - Keuntungan: Query capabilities, relationships\n\n4. Encrypted Shared Preferences - SharedPreferences yang terenkripsi\n   - Cocok untuk: Data sensitive seperti token\n\nUntuk EduLite, kami gunakan:\n- SharedPreferences untuk user info dan simple data\n- JSON lokal untuk materials dan quizzes\n\nBest Practices:\n- Simpan sensitive data dengan enkripsi\n- Implement backup mechanism\n- Handle data migration saat upgrade app",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 8,
+    "title": "Testing di Flutter",
+    "content": "Testing adalah proses memverifikasi bahwa aplikasi berjalan sesuai dengan yang diharapkan.\n\nTipe-tipe Testing:\n1. Unit Testing - Test untuk individual functions/classes\n   - Menggunakan flutter_test\n   - Test logic layer\n\n2. Widget Testing - Test untuk widgets\n   - Verify widget appearance dan behavior\n   - Test user interactions\n\n3. Integration Testing - Test untuk keseluruhan aplikasi\n   - Simulate real user scenarios\n   - Test multiple screens\n\n4. Performance Testing - Test untuk performance\n   - Measure widget build time\n   - Monitor memory usage\n\nWriting Tests:\n```dart\ntest('Counter increments', () {\n  expect(counter.increment(), 1);\n});\n\ntestWidgets('Widget test', (WidgetTester tester) async {\n  await tester.pumpWidget(MyApp());\n  expect(find.text('Hello'), findsOneWidget);\n});\n```\n\nBest Practices:\n- Tulis tests untuk critical functionality\n- Maintain test coverage minimal 60%\n- Update tests saat mengubah functionality",
+    "thumbnail": "assets/images/placeholder.jfif"
+  },
+  {
+    "id": 9,
+    "title": "Performance Optimization",
+    "content": "Performance optimization adalah proses membuat aplikasi berjalan lebih cepat dan efisien.\n\nCommon Performance Issues:\n1. Unnecessary Rebuilds - Widget rebuild terlalu sering\n   - Solution: Gunakan const constructor, RepaintBoundary\n\n2. Heavy Computations - Calculation yang expensive\n   - Solution: Gunakan isolate untuk background computation\n\n3. Memory Leaks - Memory yang tidak terlepas\n   - Solution: Dispose resources properly\n\n4. Large Images - Image yang terlalu besar\n   - Solution: Compress dan cache images\n\n5. Inefficient Lists - ListView dengan banyak item\n   - Solution: Gunakan ListView.builder dengan PageView\n\nOptimization Techniques:\n- Use const constructors\n- Implement shouldRebuild di ChangeNotifier\n- Cache frequently accessed data\n- Use ListView.builder untuk long lists\n- Compress images dan assets\n- Profile dengan DevTools\n\nTools untuk profiling:\n- Flutter DevTools\n- Android Profiler\n- Xcode Instruments",
+    "thumbnail": "assets/images/placeholder.jfif"
+  }
+]

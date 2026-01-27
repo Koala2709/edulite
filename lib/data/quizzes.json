@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "title": "Kuis Flutter Dasar",
+    "time_minutes": 15,
+    "questions": [
+      {
+        "q": "Flutter dikembangkan oleh perusahaan apa?",
+        "options": ["Google", "Apple", "Microsoft", "Meta"],
+        "answer": 0
+      },
+      {
+        "q": "Bahasa pemrograman yang digunakan Flutter adalah?",
+        "options": ["Java", "Kotlin", "Dart", "Swift"],
+        "answer": 2
+      },
+      {
+        "q": "Apa kepanjangan dari UI dalam konteks Flutter?",
+        "options": ["User Interface", "Unified Input", "Universal Integration", "User Implementation"],
+        "answer": 0
+      },
+      {
+        "q": "Fitur apa yang membuat development dengan Flutter lebih cepat?",
+        "options": ["Debug Mode", "Hot Reload", "Cold Reload", "Full Reload"],
+        "answer": 1
+      },
+      {
+        "q": "Flutter dapat digunakan untuk membangun aplikasi di platform mana saja?",
+        "options": ["Hanya Mobile", "Mobile dan Web", "Mobile, Web, dan Desktop", "Semua platform"],
+        "answer": 2
+      },
+      {
+        "q": "Apa itu Widget dalam Flutter?",
+        "options": ["Tombol untuk mengontrol aplikasi", "Kode untuk database", "Building block dari UI yang immutable", "Bahasa pemrograman"],
+        "answer": 2
+      },
+      {
+        "q": "Stateless Widget adalah widget yang...",
+        "options": ["Tidak memiliki UI", "Tidak memiliki state yang berubah", "Selalu memuat data dari internet", "Hanya bisa digunakan di Android"],
+        "answer": 1
+      },
+      {
+        "q": "MaterialApp adalah widget untuk...",
+        "options": ["Membuat tombol", "Setup aplikasi dengan Material Design", "Menampilkan list", "Database management"],
+        "answer": 1
+      },
+      {
+        "q": "Dalam Flutter, context digunakan untuk...",
+        "options": ["Menyimpan state", "Navigasi dan akses data di widget tree", "Membuat database", "Mengakses file system"],
+        "answer": 1
+      },
+      {
+        "q": "Apa fungsi dari pubspec.yaml?",
+        "options": ["Mengatur style UI", "Mendefinisikan dependencies dan metadata proyek", "Menjalankan aplikasi", "Menghapus bug"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Kuis Dart Intermediate",
+    "time_minutes": 15,
+    "questions": [
+      {
+        "q": "Keyword untuk membuat variabel tidak bisa berubah di Dart adalah?",
+        "options": ["var", "let", "final", "static"],
+        "answer": 2
+      },
+      {
+        "q": "Apa perbedaan antara 'final' dan 'const' di Dart?",
+        "options": ["Sama saja", "final hanya di compile time, const saat runtime", "const hanya di compile time, final bisa saat runtime", "Tidak ada perbedaan signifikan"],
+        "answer": 2
+      },
+      {
+        "q": "Null safety di Dart membantu untuk...",
+        "options": ["Mempercepat runtime", "Mencegah null pointer exception", "Menghemat memory", "Membuat code lebih pendek"],
+        "answer": 1
+      },
+      {
+        "q": "Tipe data yang tidak termasuk dalam Dart adalah?",
+        "options": ["String", "int", "Char", "bool"],
+        "answer": 2
+      },
+      {
+        "q": "Spread operator (...) dalam Dart digunakan untuk?",
+        "options": ["Membagi string", "Mereplikasi elements dari collection", "Membuat function", "Deklarasi variable"],
+        "answer": 1
+      },
+      {
+        "q": "Apa itu Future dalam Dart?",
+        "options": ["Variable yang disimpan untuk masa depan", "Representasi dari nilai yang akan tersedia di masa depan", "Loop yang akan dijalankan kemudian", "Enum khusus Dart"],
+        "answer": 1
+      },
+      {
+        "q": "Keyword 'async' digunakan untuk...",
+        "options": ["Membuat function yang synchronous", "Membuat function yang dapat menjalankan operasi asynchronous", "Mendeklarasikan variable", "Import library"],
+        "answer": 1
+      },
+      {
+        "q": "Apa fungsi dari 'await' dalam Dart?",
+        "options": ["Menunggu Future selesai dan mendapatkan hasilnya", "Membuat delay dalam program", "Membatalkan operasi", "Mereset variable"],
+        "answer": 0
+      },
+      {
+        "q": "Inheritance dalam Dart menggunakan keyword...",
+        "options": ["inherit", "extends", "implements", "abstract"],
+        "answer": 1
+      },
+      {
+        "q": "Mixin dalam Dart digunakan untuk...",
+        "options": ["Multiple inheritance", "Mixtureing data types", "Membuat class menjadi abstract", "Menggabungkan methods dari class lain tanpa inheritance"],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Kuis State Management",
+    "time_minutes": 15,
+    "questions": [
+      {
+        "q": "Apa itu state management?",
+        "options": ["Cara mengelola database", "Cara mengatur dan memperbaharui data yang berubah di aplikasi", "Cara membuat UI", "Cara mengatur file system"],
+        "answer": 1
+      },
+      {
+        "q": "setState() dalam Flutter digunakan untuk...",
+        "options": ["Mengubah state dan trigger rebuild di Stateless Widget", "Mengubah state dan trigger rebuild di Stateful Widget", "Membuat state di level global", "Menghapus state"],
+        "answer": 1
+      },
+      {
+        "q": "Provider adalah solution untuk...",
+        "options": ["Backend services", "State management yang scalable dan mudah", "Database lokal", "Networking"],
+        "answer": 1
+      },
+      {
+        "q": "ChangeNotifier dalam Provider digunakan untuk...",
+        "options": ["Mendeteksi perubahan di UI", "Membuat state yang dapat notified ketika berubah", "Membuat animasi", "Logging data"],
+        "answer": 1
+      },
+      {
+        "q": "Apa perbedaan Provider.of<> dan context.watch<>?",
+        "options": ["Tidak ada perbedaan", "Provider.of tidak rebuild, context.watch rebuild saat perubahan", "context.watch tidak rebuild, Provider.of rebuild", "Provider.of untuk global, context.watch untuk lokal"],
+        "answer": 1
+      },
+      {
+        "q": "MultiProvider digunakan untuk...",
+        "options": ["Membuat multiple backends", "Meng-provide multiple ChangeNotifier di root aplikasi", "Menggabungkan UI dari berbagai provider", "Backup data"],
+        "answer": 1
+      },
+      {
+        "q": "Consumer widget dalam Provider digunakan untuk...",
+        "options": ["Menjalankan transaksi", "Membuat context lebih mudah diakses", "Granular rebuild hanya untuk bagian yang memanfaatkan provider", "Menampilkan dialog"],
+        "answer": 2
+      },
+      {
+        "q": "Riverpod adalah evolution dari Provider karena...",
+        "options": ["Lebih cepat", "Lebih powerful dan tidak depend pada context", "Lebih mudah", "Lebih ringan"],
+        "answer": 1
+      },
+      {
+        "q": "GetX dalam state management menyediakan...",
+        "options": ["Hanya state management", "State management + routing + dependency injection", "Hanya routing", "Hanya UI components"],
+        "answer": 1
+      },
+      {
+        "q": "Kapan kita perlu menggunakan state management complex seperti Redux?",
+        "options": ["Aplikasi sederhana dengan sedikit state", "Aplikasi besar dengan banyak state interactions", "Semua aplikasi harus pakai Redux", "Tidak perlu pernah menggunakan Redux"],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Kuis Widget dan Layout",
+    "time_minutes": 15,
+    "questions": [
+      {
+        "q": "Row widget digunakan untuk mengatur child widgets secara...",
+        "options": ["Vertical", "Horizontal", "Diagonal", "Radial"],
+        "answer": 1
+      },
+      {
+        "q": "Column widget mengatur child widgets secara...",
+        "options": ["Horizontal", "Vertical", "Grid", "Circular"],
+        "answer": 1
+      },
+      {
+        "q": "Apa fungsi dari Expanded widget?",
+        "options": ["Memperbesar font", "Mengisi space tersisa di parent widget", "Membuat animation", "Membuat responsive design"],
+        "answer": 1
+      },
+      {
+        "q": "ListView.builder digunakan untuk...",
+        "options": ["Membuat static list", "Membuat list yang dapat di-scroll dengan item builder", "Membuat grid", "Membuat dropdown"],
+        "answer": 1
+      },
+      {
+        "q": "Stack widget memungkinkan...",
+        "options": ["Stacking data di memory", "Menumpuk widgets di atas satu sama lain dengan positioning", "Membuat stack trace", "Menyimpan history"],
+        "answer": 1
+      },
+      {
+        "q": "SingleChildScrollView digunakan ketika...",
+        "options": ["Tidak perlu scroll", "Content lebih besar dari viewport dan perlu scroll", "Membuat list yang panjang", "Membuat aplikasi web"],
+        "answer": 1
+      },
+      {
+        "q": "Container adalah widget yang berguna untuk...",
+        "options": ["Menyimpan widget lain", "Styling dan positioning dengan padding, margin, color, dll", "Membuat database container", "Membuat HTTP container"],
+        "answer": 1
+      },
+      {
+        "q": "Scaffold widget menyediakan...",
+        "options": ["Raw canvas", "Basic structure dengan AppBar, Body, FloatingActionButton, dll", "Database", "Network connection"],
+        "answer": 1
+      },
+      {
+        "q": "FloatingActionButton biasanya digunakan untuk...",
+        "options": ["Navigasi", "Action utama yang dapat diakses dari berbagai screen", "Login", "Settings"],
+        "answer": 1
+      },
+      {
+        "q": "GridView.builder cocok digunakan untuk menampilkan...",
+        "options": ["Data linear", "Data dalam bentuk grid 2D seperti galeri foto", "Hanya text", "Hanya tombol"],
+        "answer": 1
+      }
+    ]
+  }
+]
